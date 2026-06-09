@@ -1,0 +1,19 @@
+{
+  "candidateId": "0d25732a-8393-4e52-96f8-0a54a6953a6c",
+  "projectId": "ds-multi-agent-content-company-that-design-system",
+  "runId": "b63bc749-3f76-4277-ab5b-883bb6317372",
+  "conversationId": "4206b835-bc21-493f-97e3-bb6ecc283717",
+  "provenance": {
+    "summary": "Detected from DESIGN.md after a successful run.",
+    "detectedAt": 1781016434752
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 15329,
+      "copied": true
+    }
+  ]
+}
