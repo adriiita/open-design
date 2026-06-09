@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "vibe-life-mq6szuj5",
+  "title": "Vibe Life",
+  "version": "0.1.0",
+  "description": "Reusable Open Design package for Vibe Life, a system that turns raw ideas and persistent brand context into publish-ready personal-brand content across text, voice, avatar video, and HyperFrames-edited video.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

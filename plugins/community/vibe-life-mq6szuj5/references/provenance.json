@@ -1,0 +1,47 @@
+{
+  "candidateId": "1f448a90-1afe-44fd-968e-e734332f3b36",
+  "projectId": "ds-multi-agent-content-company-that-design-system",
+  "runId": "4830192a-d6da-41f6-8e07-df54620a4bb6",
+  "conversationId": "4206b835-bc21-493f-97e3-bb6ecc283717",
+  "provenance": {
+    "summary": "Detected from README.md, DESIGN.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1781018787780
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6997,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 15279,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4653,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2258,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 9452,
+      "copied": true
+    }
+  ]
+}
