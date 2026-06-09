@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "multi-agent-content-company-design-system-mq6rgpcm",
+  "title": "multi-agent content company Design System",
+  "version": "0.1.0",
+  "description": "> Category: Custom > Surface: web product, workspace UI, content generation flows > Source basis: `context/source-context.md`, bounded local intake at `context/local-code/vl.md`, captured tokens/components under `context",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
